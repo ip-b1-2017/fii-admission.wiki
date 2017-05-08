@@ -106,13 +106,16 @@ URL-uri:
     * withdraw_application (session_name, username, token + vezi Frontend)
     * withdraw_application_save (session_name, username, token, method="POST" + vezi Frontend)
 
-**Model**:    
+**Model**:
+
     * pachete login/sign up
+
     * CRUD (Create, Read, Update, Delete) 
                Web App-ul ce va raspunde requesturilor o sa fie un Spring Boot Framework
                https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x
                Totate metodele vor fi apelate pe localhost:8080/(admin sau user)
                Create:
+
     * /user/new_candidat : (POST) cnp*, nume, prenume, email*, nationalitate, olimpic, adresa, url_poza_diploma, ...
     * /admin/new_prof: (POST)
     * /admin/new_sala : (POST)
